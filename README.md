@@ -47,3 +47,137 @@ source .venv/bin/activate
 pip install -r requirements.txt
 uvicorn backend_python.main:app --host 0.0.0.0 --port 8000 --reload
 ```
+
+# 🚀 Autonomous AI Startup Builder
+
+An AI-powered platform that helps entrepreneurs transform startup ideas into launch-ready businesses through intelligent automation, market research, competitor analysis, MVP planning, and business strategy generation.
+
+## 🌟 Overview
+
+Building a startup requires extensive research, planning, technical decisions, and financial analysis.
+
+**Autonomous AI Startup Builder** simplifies this journey by bringing essential startup-building tools together in one platform. Users can explore ideas, evaluate business feasibility, research competitors, design MVP architecture, and prepare investor-ready pitch decks.
+
+## ✨ Key Features
+
+- **AI-Powered Idea Generation:** Generate and expand startup ideas using AI.
+- **Market Research:** Explore market opportunities and business trends.
+- **Competitor Analysis:** Analyze competitors and identify market gaps.
+- **Feasibility Analysis:** Evaluate startup ideas through structured feasibility reports.
+- **MVP Architecture:** Generate technical architecture and MVP blueprints.
+- **Pitch Deck Studio:** Prepare structured investor pitch decks.
+- **Investor Feedback:** Organize and review investor feedback.
+- **Vibe Coding Studio:** AI-assisted development workflow.
+- **Launch Center:** Organize startup launch and deployment activities.
+- **Dashboard:** Manage startup projects from a centralized interface.
+- **Authentication & Billing:** Includes authentication and payment-related services.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React | Frontend user interface |
+| TypeScript | Type-safe application development |
+| Vite | Frontend development and build tooling |
+| Python | Backend functionality |
+| Node.js | Server-side runtime |
+| Gemini API | AI-powered capabilities |
+| SQLite | Database functionality |
+| CSS | Styling and responsive UI |
+
+## 🏗️ Project Structure
+
+```text
+autonomous-ai-startup-builder/
+│
+├── backend_python/       # Python backend
+├── public/               # Static assets
+├── server/
+│   ├── agents/           # AI agent workflows
+│   ├── services/         # Application services
+│   └── db.ts             # Database functionality
+│
+├── shared/               # Shared types
+├── src/
+│   ├── components/       # React components
+│   ├── assets/           # Images and assets
+│   └── lib/              # Frontend utilities
+│
+├── tests/                # Test files
+├── .env.example          # Environment configuration template
+├── package.json
+├── requirements.txt
+└── README.md
+```
+
+## ⚙️ Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Amiteshchoudhary/autonomous-ai-startup-builder.git
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd autonomous-ai-startup-builder
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env` file using `.env.example` as a reference.
+
+Add the required API keys and configuration values.
+
+**Important:** Never upload your actual `.env` file or API secrets to GitHub.
+
+### 5. Start the Application
+
+```bash
+npm run dev
+```
+
+Check `package.json` for the available scripts and additional backend startup instructions.
+
+## 🔐 Environment Configuration
+
+The project supports configuration for services such as:
+
+- Gemini API
+- Tavily API
+- Database path
+- Application URL
+- Payment integrations
+
+Add valid credentials only when the corresponding integrations are required.
+
+## 🧪 Testing
+
+The repository includes tests for backend functionality and application workflows.
+
+```bash
+npm test
+```
+
+Check `package.json` for the exact available test commands.
+
+## 🎯 Project Goal
+
+The goal is to reduce the complexity of early-stage startup development by combining AI-powered research, business planning, technical architecture, and launch preparation into a unified platform.
+
+## 👨‍💻 Author
+
+**Amitesh Choudhary**
+
+GitHub: [@Amiteshchoudhary](https://github.com/Amiteshchoudhary)
+
+## 📄 License
+
+Add a license to this repository if you intend to distribute the project under specific open-source terms.
