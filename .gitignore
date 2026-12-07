@@ -1,0 +1,19 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+data/
+.venv/
+__pycache__/
+*.pyc
+# Database files
+*.db
+*.db-wal
+*.db-shm
+
+# AI Studio artifacts
+.aistudio/

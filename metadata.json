@@ -1,0 +1,8 @@
+{
+  "name": "Autonomous AI Startup Builder",
+  "description": "Multi-agent AI platform powered by Gemini, LangGraph, and real-time Google web research that transforms raw startup ideas into researched, feasible, architected, blueprinted, and investor-ready ventures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

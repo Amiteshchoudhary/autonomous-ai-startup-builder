@@ -1,0 +1,262 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: #1c1917;
+    background-color: #faf9f5;
+  }
+
+  body {
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, .font-editorial {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  h3, h4, .font-display {
+    font-family: var(--font-sans);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Clean Scrollbar Discipline — Zero Clunky Native Grey Scrollbars */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.thin-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(168, 162, 158, 0.45) transparent;
+}
+.thin-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.thin-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.thin-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(168, 162, 158, 0.4);
+  border-radius: 9999px;
+}
+.thin-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(190, 24, 93, 0.45);
+}
+
+/* ============================================================================
+   MODERN INDIAN LUXURY ENTERPRISE SURFACES (WHITE · MARIGOLD · LIGHT GREEN · PINK)
+   ZERO PURPLE / ZERO INDIGO / ZERO VIOLET
+   ============================================================================ */
+
+.saas-canvas {
+  background-color: #f7f4ec;
+  background-image:
+    radial-gradient(at 0% 0%, rgba(254, 240, 138, 0.34) 0px, transparent 40%),
+    radial-gradient(at 100% 0%, rgba(251, 207, 232, 0.28) 0px, transparent 38%),
+    radial-gradient(at 100% 100%, rgba(187, 247, 208, 0.3) 0px, transparent 42%);
+}
+
+.luxury-sidebar {
+  background: linear-gradient(180deg, #ffffff 0%, #fffdf8 62%, #fbf7ec 100%);
+}
+
+/* Delicate Indian lotus-jali architectural lattice motif (ultra-subtle 4% ink) */
+.indian-jali-bg {
+  background-image:
+    radial-gradient(circle at 12px 12px, rgba(190, 24, 93, 0.05) 1.2px, transparent 1.2px),
+    radial-gradient(circle at 24px 24px, rgba(202, 138, 4, 0.07) 1.2px, transparent 1.2px);
+  background-size: 24px 24px;
+}
+
+/* Signature 3px Indian Silk / Rangoli Top Hairline (Marigold -> Lotus Pink -> Leaf Green) */
+.indian-accent-strip {
+  background: linear-gradient(90deg, #eab308 0%, #db2777 52%, #16a34a 100%);
+}
+
+.hero-indian-surface {
+  background:
+    radial-gradient(circle at 92% 8%, rgba(254, 240, 138, 0.56), transparent 36%),
+    radial-gradient(circle at 5% 92%, rgba(187, 247, 208, 0.4), transparent 38%),
+    radial-gradient(circle at 56% 98%, rgba(251, 207, 232, 0.36), transparent 38%),
+    #ffffff;
+}
+
+.landing-indian-bg {
+  background-color: #ffffff;
+  background-image:
+    radial-gradient(circle at 12% 6%, rgba(254, 243, 199, 0.6) 0px, transparent 36%),
+    radial-gradient(circle at 88% 8%, rgba(252, 231, 243, 0.55) 0px, transparent 38%),
+    radial-gradient(circle at 50% 42%, rgba(220, 252, 231, 0.38) 0px, transparent 42%);
+}
+
+.glass-header {
+  background: rgba(255, 253, 249, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.premium-card {
+  background-color: #ffffff;
+  border: 1px solid rgba(214, 206, 190, 0.85);
+  box-shadow:
+    0 1px 2px rgba(28, 25, 23, 0.03),
+    0 12px 32px -14px rgba(180, 83, 9, 0.12),
+    0 2px 6px -2px rgba(190, 24, 93, 0.04);
+}
+
+.surface-panel {
+  background-color: #ffffff;
+  border: 1px solid rgba(214, 206, 190, 0.85);
+  box-shadow: 0 2px 10px -4px rgba(28, 25, 23, 0.06);
+}
+
+.glass-surface {
+  background-color: #ffffff;
+  border: 1px solid rgba(214, 206, 190, 0.85);
+  box-shadow: 0 2px 10px -4px rgba(28, 25, 23, 0.06);
+}
+
+.gradient-text-indian {
+  background: linear-gradient(95deg, #be185d 0%, #ca8a04 54%, #15803d 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.btn-primary-gradient {
+  background: linear-gradient(105deg, #be185d 0%, #db2777 100%);
+  color: #ffffff;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    0 4px 14px -3px rgba(190, 24, 93, 0.45);
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 160ms ease, background 160ms ease;
+}
+
+.btn-primary-gradient:hover:not(:disabled) {
+  background: linear-gradient(105deg, #9d174d 0%, #be185d 100%);
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.3),
+    0 8px 20px -4px rgba(190, 24, 93, 0.5);
+}
+
+.btn-primary-gradient:active:not(:disabled) {
+  transform: translateY(0px);
+}
+
+.btn-green-gradient {
+  background: linear-gradient(105deg, #15803d 0%, #16a34a 100%);
+  color: #ffffff;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.26),
+    0 4px 14px -3px rgba(21, 128, 61, 0.38);
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), filter 160ms ease;
+}
+
+.btn-green-gradient:hover:not(:disabled) {
+  transform: translateY(-1px);
+  filter: brightness(1.04);
+}
+
+/* ============================================================================
+   GPU-ACCELERATED KEYFRAME ANIMATIONS (TRANSFORM & OPACITY ONLY)
+   ============================================================================ */
+
+@keyframes gradient-border-flow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animated-gradient-border {
+  position: relative;
+  background: linear-gradient(120deg, #eab308, #db2777, #22c55e, #eab308);
+  background-size: 300% 300%;
+  animation: gradient-border-flow 4s ease infinite;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 36s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes progress-shimmer {
+  0% {
+    transform: translate3d(-100%, 0, 0);
+  }
+  100% {
+    transform: translate3d(220%, 0, 0);
+  }
+}
+
+.animate-progress-shimmer {
+  animation: progress-shimmer 1.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  will-change: transform;
+}
+
+@keyframes pulse-dash {
+  0% {
+    stroke-dashoffset: 48;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-energy-line {
+  stroke-dasharray: 8 8;
+  animation: pulse-dash 1.2s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .animate-marquee {
+    animation: none !important;
+  }
+}
